@@ -1,0 +1,2 @@
+Enter 3 integers to sort: 23828 342589 1247
+Sorted: 1247 23828 342589

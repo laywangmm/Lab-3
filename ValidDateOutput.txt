@@ -1,0 +1,2 @@
+Enter date to validate in mm/dd/yyy format: 11/01/2006
+11/1/2006 is a valid date 

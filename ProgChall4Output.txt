@@ -1,0 +1,5 @@
+Enter Exam 1 scores: 67
+Enter Exam 2 scores: 69
+Enter Exam 3 scores: 41
+Average: 59.0
+Letter Grade: F
